@@ -21,6 +21,7 @@ header {
     align-items: center;
     padding: 30px;
     margin-left: 50px;
+    font-size: 30px;
 }
 
 ul {
@@ -57,15 +58,6 @@ a {
     margin-bottom: 40px;
     max-width: 500px;
     color: #bbb;
-}
-
-.botao {
-    display: inline-block;
-    padding: 15px 30px;
-    background-color: #4d7cfe;
-    color: #ffffff;
-    font-weight: bold;
-    border-radius: 5px;
 }
 
 .titulo-secao {
@@ -119,4 +111,137 @@ a {
 
 .info-projeto a {
     color: #4d7cfe;
+}
+
+.sobre {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    max-width: 1200px;
+}
+
+.img-sobre {
+    height: 400px;
+    background-color: #161616;
+    border-radius: 10px;
+}
+
+.conteudo-sobre h2 {
+    margin-bottom: 30px;
+}
+
+.conteudo-sobre p {
+    margin-bottom: 20px;
+    color: #bbb;
+}
+
+.habilidades {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.tag-habilidades {
+    background-color: rgba(77, 124, 254, 0.2);
+    color: #4d7cfe;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin: 0 10px 10px 0;
+    font-size: 14px;
+}
+
+.botoes-contato {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+.botao-contato {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-weight: 500;
+    min-width: 160px;
+    color: #0a0a0a;
+}
+
+.whatsapp {
+    background-color: #25d366;
+}
+
+.email {
+    background-color: #ea4335;
+}
+
+.linkedin {
+    background-color: #0077b5;
+}
+
+.github {
+    background-color: #ffffff;
+}
+
+footer {
+    padding: 20px 5%;
+    text-align: center;
+    border-top: 1px solid #222;
+}
+
+.efeito-cursor {
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+}
+
+.efeito-cursor:hover {
+    transform: translateY(-5px);
+}
+
+.cursor {
+    pointer-events: none;
+    position: fixed;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: rgba(77, 124, 254, 0.5);
+    z-index: 99;
+    transform: translate(-50%, -50%);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        font-size: 20px;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        margin-left: 0;
+    }
+
+    ul {
+        gap: 20px;
+        justify-content: flex-start;
+    }
+
+    .secao {
+        padding: 60px 20px;
+    }
+
+    .sobre {
+        grid-template-columns: 1fr;
+    }
+
+    .img.sobre {
+        height: auto;
+    }
 }
